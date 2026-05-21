@@ -1,0 +1,13 @@
+{
+  "url": "https://httpbin.org/status/500",
+  "status_code": 500,
+  "headers": {
+    "Date": "Thu, 21 May 2026 16:19:52 GMT",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "0",
+    "Connection": "keep-alive",
+    "Server": "gunicorn/19.9.0",
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Allow-Credentials": "true"
+  }
+}

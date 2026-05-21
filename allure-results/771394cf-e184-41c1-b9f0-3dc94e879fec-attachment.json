@@ -1,0 +1,26 @@
+{
+  "history": [
+    {
+      "step": 1,
+      "status_code": 302,
+      "url": "https://httpbin.org/redirect/3",
+      "location": "/relative-redirect/2"
+    },
+    {
+      "step": 2,
+      "status_code": 302,
+      "url": "https://httpbin.org/relative-redirect/2",
+      "location": "/relative-redirect/1"
+    },
+    {
+      "step": 3,
+      "status_code": 302,
+      "url": "https://httpbin.org/relative-redirect/1",
+      "location": "/get"
+    }
+  ],
+  "final": {
+    "status_code": 200,
+    "url": "https://httpbin.org/get"
+  }
+}

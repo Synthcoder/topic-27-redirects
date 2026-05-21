@@ -1,0 +1,14 @@
+{
+  "history": [
+    {
+      "step": 1,
+      "status_code": 302,
+      "url": "https://httpbin.org/redirect/1",
+      "location": "/get"
+    }
+  ],
+  "final": {
+    "status_code": 200,
+    "url": "https://httpbin.org/get"
+  }
+}

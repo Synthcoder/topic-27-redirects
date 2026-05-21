@@ -1,0 +1,14 @@
+{
+  "url": "https://httpbin.org/redirect/1",
+  "status_code": 302,
+  "headers": {
+    "Date": "Thu, 21 May 2026 16:19:41 GMT",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "215",
+    "Connection": "keep-alive",
+    "Server": "gunicorn/19.9.0",
+    "Location": "/get",
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Allow-Credentials": "true"
+  }
+}

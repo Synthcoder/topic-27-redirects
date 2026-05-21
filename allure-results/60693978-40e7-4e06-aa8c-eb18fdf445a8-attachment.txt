@@ -1,0 +1,2 @@
+[32mINFO    [0m WDM:logger.py:11 ====== WebDriver manager ======
+[32mINFO    [0m WDM:logger.py:11 Driver [C:\Users\NOVA\.wdm\drivers\edgedriver\win64\148.0.3967.70\msedgedriver.exe] found in cache by browser version
